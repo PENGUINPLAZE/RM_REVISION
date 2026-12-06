@@ -1,4 +1,4 @@
-# RM Revise: setup
+# Blueprint: setup
 
 Everything a student does is saved **in their own browser** only. There is no database, sign-in or tracking,
 and the fonts and 3D library are part of the site, so it never contacts Google or anyone else.

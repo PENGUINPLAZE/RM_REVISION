@@ -3,17 +3,17 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>RM Revise — IGCSE Design &amp; Technology 0445 (Resistant Materials)</title>
-<meta name="description" content="Free step-by-step revision for Cambridge IGCSE Design &amp; Technology 0445: Resistant Materials, Paper 1 design technique, 3D tools, labs and quizzes. Made by Alexey Lykosov.">
+<title>Blueprint — IGCSE Design &amp; Technology 0445 (Resistant Materials)</title>
+<meta name="description" content="Free step-by-step revision for Cambridge IGCSE Design &amp; Technology 0445: Resistant Materials, Paper 1 design technique, 3D tools, labs and quizzes.">
 <meta name="theme-color" content="#111317">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="manifest" href="manifest.json">
-<meta name="apple-mobile-web-app-title" content="RM Revise">
+<meta name="apple-mobile-web-app-title" content="Blueprint">
 <meta property="og:type" content="website">
-<meta property="og:site_name" content="RM Revise">
-<meta property="og:title" content="RM Revise – IGCSE D&amp;T 0445, step by step">
+<meta property="og:site_name" content="Blueprint">
+<meta property="og:title" content="Blueprint – IGCSE D&amp;T 0445, step by step">
 <meta property="og:description" content="Resistant Materials and Paper 1 design, with 3D tool models, labs and exam technique. Free, no login.">
 <meta property="og:url" content="https://penguinplaze.github.io/RM_REVISION/">
 <meta property="og:image" content="https://penguinplaze.github.io/RM_REVISION/og.png">
@@ -779,13 +779,15 @@ body:has(#lbar) #privbar{bottom:96px}
 /* themes tint the home hero too */
 body[data-theme]:not([data-theme=""]) .hero2{background:radial-gradient(120% 90% at 85% 0%,color-mix(in oklab,var(--brand) 10%,#fff) 0%,transparent 55%),radial-gradient(90% 80% at 0% 100%,color-mix(in oklab,var(--brand) 26%,#fff) 0%,transparent 60%),linear-gradient(160deg,color-mix(in oklab,var(--brand) 16%,#fff),color-mix(in oklab,var(--brand) 24%,#f3f4f6))}
 body[data-theme=carbon] .hero2{background:linear-gradient(160deg,#dcdfe3,#c4c9cf)}
+
+.homeg2{align-items:start}
 </style>
 <script src="config.js"></script>
 </head>
 <body>
 <header class="top">
   <button class="menuBtn" id="menuBtn" aria-label="Open menu">☰</button>
-  <a class="logo" href="#home"><span class="mk" aria-hidden="true"><svg viewBox="0 0 32 32"><rect x="17" y="6" width="10" height="20" rx="1.5" fill="#4f74ff"/><path d="M5 6h9.5v6.2L23 9.5v13l-8.5-2.7V26H5z" fill="#fff"/><path d="M14.5 12.2 23 9.5M14.5 19.8 23 22.5" stroke="#111317" stroke-width="1.2"/></svg></span><span>RM Revise<small>Garden International School · D&amp;T 0445 ›</small></span></a>
+  <a class="logo" href="#home"><span class="mk" aria-hidden="true"><svg viewBox="0 0 32 32"><rect x="17" y="6" width="10" height="20" rx="1.5" fill="#4f74ff"/><path d="M5 6h9.5v6.2L23 9.5v13l-8.5-2.7V26H5z" fill="#fff"/><path d="M14.5 12.2 23 9.5M14.5 19.8 23 22.5" stroke="#111317" stroke-width="1.2"/></svg></span><span>Blueprint<small>Garden International School · D&amp;T 0445 ›</small></span></a>
   <div class="sp"></div>
   <div class="searchBox"><input id="q" type="text" placeholder="Search topics…" autocomplete="off"><div class="sres" id="sres"></div></div>
   <div id="authSlot"></div>
@@ -2738,7 +2740,7 @@ T3D.calipers={act:'Set the calipers to the work',t0:0.6,build(K){const T=THREE,V
   [[o,ao],[i,ai]].forEach(([c,a])=>{c.a.rotation.z=a;c.b.rotation.z=-a;const w=legX(c===o?3.0:0.58,-3,a)-(c===o?0.2:0.18);c.rod.scale.y=Math.max(0.2,2*w);c.nut.position.x=w+0.1;});}};}};
 T3D.pencil=T3D.knife;T3D.handvice=T3D.pliers;T3D.printer3d=T3D.printer;
 
-/* ===== RM Revise CORE (shared by the Google Sheet script and the in-browser demo) ===== */
+/* ===== Blueprint CORE (shared by the Google Sheet script and the in-browser demo) ===== */
 function RMCore(env) {
   var db = env.db, cfg = env.cfg;
   var SCHEMA = {
@@ -2991,7 +2993,7 @@ function localCore(){if(CORE)return CORE;let S=lget(LKEY.db,{})||{};
  const db={rows:t=>S[t]||(S[t]=[]),insert(t,h,o){const r={};h.forEach(k=>r[k]=str(o[k]));(S[t]||(S[t]=[])).push(r);save();},update(t,k,v,p){(S[t]||[]).forEach(r=>{if(String(r[k])===String(v))for(const f in p)r[f]=str(p[f]);});save();},remove(t,k,v){S[t]=(S[t]||[]).filter(x=>String(x[k])!==String(v));save();},clear(t){S[t]=[];save();}};
  const hash=s=>{let a=0x811c9dc5,b=0x1b873593;for(let i=0;i<s.length;i++){const c=s.charCodeAt(i);a=Math.imul(a^c,16777619);b=Math.imul(b+c,2246822519)^(a>>>13);}let o='';for(let i=0;i<4;i++){a=Math.imul(a^(b>>>7),2654435761);b=Math.imul(b^(a>>>11),1597334677);o+=('00000000'+(a>>>0).toString(16)).slice(-8)+('00000000'+(b>>>0).toString(16)).slice(-8);}return o;};
  const uuid=()=>{try{return crypto.randomUUID();}catch(e){return 'xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx'.replace(/[xy]/g,c=>(Math.random()*16|0).toString(16));}};
- const env={db,local:true,demo:false,now:()=>Date.now(),uuid,hash,sendMail(){},cfg:{SITE_NAME:'RM Revise',SITE_URL:'',DOMAIN:'device',OWNER_EMAILS:[],SESSION_DAYS:30,TZ_HOURS:8}};
+ const env={db,local:true,demo:false,now:()=>Date.now(),uuid,hash,sendMail(){},cfg:{SITE_NAME:'Blueprint',SITE_URL:'',DOMAIN:'device',OWNER_EMAILS:[],SESSION_DAYS:30,TZ_HOURS:8}};
  const handle=RMCore(env);handle({action:'_init'});
  CORE={handle,db,raw:()=>S,replace(n){S=n||{};save();CORE=null;}};return CORE;}
 const Api={async call(action,p){const j=localCore().handle(JSON.parse(JSON.stringify(Object.assign({action},p||{}))));if(!j.ok)throw new Error(j.error||'Something went wrong');return j;}};
@@ -3026,7 +3028,7 @@ const Auth={S:{user:null,isAdmin:false,announcements:[],goals:[],shop:[],setting
 /* ---------- opening any link or pasted code ---------- */
 const Links={async open(code){const kind=Pack.kindOf(code)||(String(code).trim()[0]==='z'||String(code).trim()[0]==='j'?'':'');let d;
   try{d=await Pack.dec(code);}catch(e){toast('That link or code is not complete – copy the whole thing');return;}
-  const k=d.k||kind;if(k==='sync')return Sync.ask(d);if(k==='card')return Friends.add(d);if(k==='class')return Classroom.receive(d);toast('Not a RM Revise link');}};
+  const k=d.k||kind;if(k==='sync')return Sync.ask(d);if(k==='card')return Friends.add(d);if(k==='class')return Classroom.receive(d);toast('Not a Blueprint link');}};
 
 /* ---------- personal sync link ---------- */
 const Sync={async make(){const u=localCore().raw().users||[];const pk=lget(LKEY.pack,null);
@@ -3154,10 +3156,10 @@ ${[['success','Exam Success Kit','Game plans for each paper, memory tricks, inst
 ['heat','Tempering colours','Slide the temperature, watch the oxide colour.'],
 ['processes','Process Stepper','Vacuum forming, injection moulding, casting, step by step.'],
 ['design','Spec Builder','Write a measurable ACCESS FM specification.'],
-['quiz','Quiz & flashcards','Topic quizzes and flip cards for key terms.'],['written','Written questions','Exam-style questions with mark schemes.'],['cheats','Cheat sheets','Key numbers, materials, processes and tools on one page.']]
+['quiz','Quiz & flashcards','Topic quizzes and flip cards for key terms.'],['written','Written questions','Exam-style questions with mark schemes.'],['cheats','Cheat sheets','Key numbers, materials, processes and tools on one page.'],['paper1','Paper 1 technique','The 75-minute plan and how every part (a)–(g) is marked.']]
 .map(([h,t,d],n)=>`<a class="labcard" href="#${h}"><span class="ln">${String(n+1).padStart(2,'0')}</span><b>${t}</b><span class="ld">${d}</span><svg class="m-arrow" viewBox="0 0 16 16"><path d="M3 8h9M8.5 4.5 12 8l-3.5 3.5"/></svg></a>`).join('')}
 </div>
-<section class="creator"><span class="cr-av big">AL</span><div><p class="eyebrow">Creator</p><h3>Alexey Lykosov</h3><p class="cr-role">IGCSE Year 11 student · Garden International School</p><p class="cr-txt">I built RM Revise to make revising Design &amp; Technology 0445 quicker and more hands-on: short lessons, tools you can actually use in 3D, and exam technique that gets marks. Spotted a mistake or want a feature? Tell me at school.</p></div></section>
+
 <h2>How you are assessed (exams up to 2027)</h2>
 <div class="tw"><table class="t"><tr><th>Component</th><th>Time</th><th>Marks</th><th>Weighting</th><th>What it is</th></tr>
 <tr><td><b>Paper 1 – Product Design</b></td><td>1 h 15 min</td><td>50</td><td>25%</td><td>Answer ONE of three design questions on A3 sheets – specification, ideas, evaluation, development.</td></tr>
@@ -4113,24 +4115,24 @@ const Privacy={
   if(ids.includes('progress')||ids.includes('class')||ids.includes('admin')){location.hash='privacy';location.reload();}else{toast('Deleted');route();}},
  notice(){try{if(localStorage.getItem('rm_privacy_ok'))return;}catch(e){return;}if(document.getElementById('privbar'))return;
   const b=document.createElement('div');b.id='privbar';b.setAttribute('role','region');b.setAttribute('aria-label','Privacy');
-  b.innerHTML=`<p><b>Your data stays on this device.</b> RM Revise has no accounts, no cookies, no tracking and no adverts. Your progress is saved in this browser only, and you can delete it at any time.</p><div class="pb-a"><a class="btn ghost sm" href="#privacy">Privacy notice</a><button class="btn sm" id="pbOk">Got it</button></div>`;
+  b.innerHTML=`<p><b>Your data stays on this device.</b> Blueprint has no accounts, no cookies, no tracking and no adverts. Your progress is saved in this browser only, and you can delete it at any time.</p><div class="pb-a"><a class="btn ghost sm" href="#privacy">Privacy notice</a><button class="btn sm" id="pbOk">Got it</button></div>`;
   document.body.appendChild(b);document.getElementById('pbOk').onclick=()=>{try{localStorage.setItem('rm_privacy_ok','1');}catch(e){}b.remove();};
   b.querySelector('a').addEventListener('click',()=>{});}};
 
-PAGES.privacy={t:'Privacy',html:()=>`${head('About','Privacy notice',`Short version: everything you do on RM Revise is saved in your own browser and nowhere else. No accounts, no cookies, no tracking, no adverts. Last updated ${PRIV_UPDATED}.`)}
+PAGES.privacy={t:'Privacy',html:()=>`${head('About','Privacy notice',`Short version: everything you do on Blueprint is saved in your own browser and nowhere else. No accounts, no cookies, no tracking, no adverts. Last updated ${PRIV_UPDATED}.`)}
  <div class="privgrid">
- <div class="card"><h3 style="margin-top:0">What is saved, and where</h3><p>Only in this browser, on this device, using its built-in storage (localStorage). RM Revise has no server or database, and nothing you do is sent to the website, to the school, or to anyone else.</p>
+ <div class="card"><h3 style="margin-top:0">What is saved, and where</h3><p>Only in this browser, on this device, using its built-in storage (localStorage). Blueprint has no server or database, and nothing you do is sent to the website, to the school, or to anyone else.</p>
   <ul class="plist"><li><b>Your progress</b>: syllabus ticks, lessons done, quiz and challenge scores, written-question marks, sketches.</li><li><b>Your game stats</b>: coins, XP, streak, cosmetics, and the display name you pick.</li><li><b>Friends you add</b>: their card (display name, avatar, scores).</li><li><b>Class updates</b> you open: your teacher's announcements, goals, questions and class board.</li></ul>
-  <p class="small muted">Tip: use a nickname as your display name. RM Revise never asks for your real name, email, student number or password.</p></div>
+  <p class="small muted">Tip: use a nickname as your display name. Blueprint never asks for your real name, email, student number or password.</p></div>
  <div class="card"><h3 style="margin-top:0">What is not collected</h3><ul class="plist"><li>No sign-in, email address, student number or password.</li><li>No cookies, analytics, tracking pixels or adverts.</li><li>No location, camera, microphone or contacts.</li><li>No outside services: the fonts and the 3D library are part of the site, so your browser does not contact Google or any other company while you revise.</li></ul>
   <p class="small muted">The only outside links are to Cambridge (syllabus and past papers), and those open only when you click them.</p></div>
  <div class="card"><h3 style="margin-top:0">Links you share</h3><ul class="plist"><li><b>Sync link</b>: holds a copy of your progress so you can open it on your other devices. The data sits after the # in the link, and browsers never send that part to a website. Keep it private: anyone with it can copy your progress, though they can't change yours.</li><li><b>Card link</b>: holds only your display name, avatar and scores. Share it with people you want on your leaderboard.</li><li><b>Class board</b>: your teacher only sees your card if you send it to them yourself.</li></ul>
   <p class="small muted">A link you have already sent is a copy. Deleting data here cannot recall it, so ask the person to remove you (friends can tap your name, then "Remove from my leaderboard").</p></div>
- <div class="card"><h3 style="margin-top:0">Teachers and admins</h3><p>Class updates are written on the admin's own device, signed with their admin key, and shared as a link. The site checks the signature so nobody can fake one. The admin key and drafts never leave the admin's device unless they copy the backup themselves.</p><p class="small muted">Questions about this notice: ask Alexey Lykosov, who made the site, or your D&amp;T teacher.</p></div>
+ <div class="card"><h3 style="margin-top:0">Teachers and admins</h3><p>Class updates are written on the admin's own device, signed with their admin key, and shared as a link. The site checks the signature so nobody can fake one. The admin key and drafts never leave the admin's device unless they copy the backup themselves.</p><p class="small muted">Questions about this notice: ask your D&amp;T teacher.</p></div>
  </div>
  <div class="card delbox" id="del"><h2 style="margin-top:0">Delete my data</h2><p class="muted">Choose what to remove from this browser. This cannot be undone. If you want to keep your progress, make a sync link in My Space first and save it somewhere.</p><div id="delList"></div>
   <div class="ctrl" style="margin-top:12px"><button class="btn bad" id="delGo">Delete selected</button><button class="btn ghost" id="delAll">Select everything</button><a class="btn ghost" href="#profile">Make a sync link first</a></div>
-  <p class="small muted" style="margin:12px 0 0">After deleting, the site starts a fresh, empty profile the next time it loads. You can also delete everything with your browser's own setting: clear "site data" for this website. Using RM Revise on another device? Delete it there too.</p></div>`,
+  <p class="small muted" style="margin:12px 0 0">After deleting, the site starts a fresh, empty profile the next time it loads. You can also delete everything with your browser's own setting: clear "site data" for this website. Using Blueprint on another device? Delete it there too.</p></div>`,
  init(){const box=document.getElementById('delList');const draw=()=>{box.innerHTML=Privacy.groups().map(g=>`<label class="delrow ${g.keys.length?'':'empty'}"><input type="checkbox" value="${g.id}" ${g.keys.length?'':'disabled'} ${g.id==='progress'&&g.keys.length?'checked':''}><span><b>${g.t}</b><small>${g.d}</small></span><em>${g.keys.length?Privacy.size(g.keys):'nothing saved'}</em></label>`).join('');};draw();
   document.getElementById('delAll').onclick=()=>box.querySelectorAll('input:not(:disabled)').forEach(i=>i.checked=true);
   document.getElementById('delGo').onclick=()=>{const ids=[...box.querySelectorAll('input:checked')].map(i=>i.value);if(!ids.length){toast('Tick what you want to delete');return;}
@@ -4247,7 +4249,7 @@ const Game={_pend:{},
   this.maint();this.popups();},
  maint(){return;const S=Auth.S,on=S.settings&&S.settings.maintenance&&!S.isAdmin;let m=document.getElementById('maint');if(!on){if(m)m.remove();return;}
   if(!m){m=document.createElement('div');m.id='maint';document.body.appendChild(m);}
-  m.innerHTML=`<div class="gatecard"><div style="font-size:2.6rem">🛠️</div><h1>Back soon</h1><p class="gsub">${esc(S.settings.maintenanceMsg||'RM Revise is being updated. Please check back in a little while.')}</p>${S.user?'':'<button class="glink" id="mtIn">Admin sign-in</button>'}</div>`;const b=document.getElementById('mtIn');if(b)b.onclick=()=>Auth.gate(true);},
+  m.innerHTML=`<div class="gatecard"><div style="font-size:2.6rem">🛠️</div><h1>Back soon</h1><p class="gsub">${esc(S.settings.maintenanceMsg||'Blueprint is being updated. Please check back in a little while.')}</p>${S.user?'':'<button class="glink" id="mtIn">Admin sign-in</button>'}</div>`;const b=document.getElementById('mtIn');if(b)b.onclick=()=>Auth.gate(true);},
  popups(){if(document.getElementById('maint')||CUR==='admin')return;const seen=(()=>{try{return JSON.parse(localStorage.getItem('rmpop')||'[]');}catch(e){return [];}})();const a=(Auth.S.announcements||[]).find(x=>x.popup&&!seen.includes(x.id));if(!a||document.getElementById('modal').classList.contains('open'))return;
   seen.push(a.id);try{localStorage.setItem('rmpop',JSON.stringify(seen.slice(-50)));}catch(e){}
   openModal(`<p class="eyebrow">Announcement</p><h2 style="margin:6px 0">${esc(a.title)}</h2><p style="white-space:pre-line">${esc(a.body)}</p><button class="btn" id="popOk">Got it</button>`);document.getElementById('popOk').onclick=closeModal;},
@@ -4261,7 +4263,7 @@ const Game={_pend:{},
  goalsHTML(){const g=Auth.S.goals||[];if(!g.length)return '<p class="muted small">No goals set right now.</p>';return g.map(x=>`<div class="goal ${x.done?'done':''}"><div class="flex" style="justify-content:space-between;gap:8px"><b>${x.done?'✅':'🎯'} ${esc(x.title)}</b><span class="pill s">+${x.reward} coins</span></div><div class="bar" style="margin:8px 0 4px"><i style="width:${Math.min(100,x.p/x.target*100)}%"></i></div><span class="small muted">${x.done?'Complete':`${Math.min(x.p,x.target)} / ${x.target}`}${x.ends?` · ends ${new Date(x.ends).toLocaleDateString()}`:''}</span></div>`).join('');},
  annHTML(max){const a=(Auth.S.announcements||[]).slice(0,max||9);return a.map(x=>`<div class="ann ${x.pinned?'pin':''}"><div class="crumb" style="margin:0">${x.pinned?'📌 Pinned · ':''}${new Date(x.created).toLocaleDateString()}</div><b>${esc(x.title)}</b><p>${esc(x.body)}</p></div>`).join('');},
  afterRoute(pg){if(pg!=='home')return;const hero=document.querySelector('#main .hero2')||document.querySelector('#main .hero');if(!hero)return;let box=document.getElementById('homeX');if(!box){box=document.createElement('div');box.id='homeX';hero.after(box);}
-  const u=Auth.S.user,S=Auth.S,nx=Path.next(),pd=Path.count();box.innerHTML=`<div class="contcard"><div><p class="eyebrow">Learning path · ${pd} of ${LESSONS.length} done</p><b>${nx?`${pd?'Next up':'Start here'}: ${nx.id} ${esc(nx.t)}`:'Every lesson done'}</b><small>${nx?esc(nx.goal)+' · '+nx.min+' min':'Time for past papers.'}</small></div><i class="cbar"><b style="width:${pd/LESSONS.length*100}%"></b></i>${nx?`<button class="btn sm" onclick="Path.open('${nx.id}')">${pd?'Continue':'Start'}</button>`:'<a class="btn sm" href="#exam">Past papers</a>'}</div>${S.settings.multiplier>1?`<div class="banner evb"><b>${S.settings.multiplier}× coins</b> event on${S.settings.multiplierEnds?' until '+new Date(S.settings.multiplierEnds).toLocaleString([],{weekday:'short',hour:'2-digit',minute:'2-digit'}):''}. Everything you earn counts double or more.</div>`:''}${S.settings.banner?`<div class="banner">${esc(S.settings.banner)}</div>`:''}${u?`<div class="grid g2" style="margin-top:14px"><div class="card"><div class="flex" style="justify-content:space-between;align-items:center"><h3 style="margin:0">This week's goals</h3><a href="#profile" class="small">My Space →</a></div>${this.goalsHTML()}</div><div class="card"><div class="flex" style="justify-content:space-between;align-items:center"><h3 style="margin:0">Announcements</h3><span class="pill">🔥 ${u.streak}-day streak</span></div>${this.annHTML(2)||'<p class="muted small">Nothing new.</p>'}<div class="flex" style="margin-top:8px"><a class="btn sm" href="#challenge">❄️ ${esc(S.settings.challengeTitle||'Challenge')}</a><a class="btn ghost sm" href="#leaderboard">🏆 Leaderboard</a></div></div></div>`
+  const u=Auth.S.user,S=Auth.S,nx=Path.next(),pd=Path.count();box.innerHTML=`<div class="contcard"><div><p class="eyebrow">Learning path · ${pd} of ${LESSONS.length} done</p><b>${nx?`${pd?'Next up':'Start here'}: ${nx.id} ${esc(nx.t)}`:'Every lesson done'}</b><small>${nx?esc(nx.goal)+' · '+nx.min+' min':'Time for past papers.'}</small></div><i class="cbar"><b style="width:${pd/LESSONS.length*100}%"></b></i>${nx?`<button class="btn sm" onclick="Path.open('${nx.id}')">${pd?'Continue':'Start'}</button>`:'<a class="btn sm" href="#exam">Past papers</a>'}</div>${S.settings.multiplier>1?`<div class="banner evb"><b>${S.settings.multiplier}× coins</b> event on${S.settings.multiplierEnds?' until '+new Date(S.settings.multiplierEnds).toLocaleString([],{weekday:'short',hour:'2-digit',minute:'2-digit'}):''}. Everything you earn counts double or more.</div>`:''}${S.settings.banner?`<div class="banner">${esc(S.settings.banner)}</div>`:''}${u?`<div class="grid g2 homeg2" style="margin-top:14px"><div class="card"><div class="flex" style="justify-content:space-between;align-items:center"><h3 style="margin:0">This week's goals</h3><a href="#profile" class="small">My Space →</a></div>${this.goalsHTML()}</div><div class="card"><div class="flex" style="justify-content:space-between;align-items:center"><h3 style="margin:0">Announcements</h3><span class="pill">🔥 ${u.streak}-day streak</span></div>${this.annHTML(2)||'<p class="muted small">Nothing new.</p>'}<div class="flex" style="margin-top:8px"><a class="btn sm" href="#challenge">❄️ ${esc(S.settings.challengeTitle||'Challenge')}</a><a class="btn ghost sm" href="#leaderboard">🏆 Leaderboard</a></div></div></div>`
    :`<div class="card joinc" style="margin-top:14px"><div><div class="crumb" style="margin:0">Coins · Shop · Leaderboard</div><h3 style="margin:4px 0">Sign in to earn coins while you revise</h3><p class="small muted" style="margin:0">Every quiz, syllabus tick and challenge earns coins for avatars, frames, titles and themes.</p></div><button class="btn" onclick="Auth.gate(true)">Sign in</button></div>`}`;},
  /* profile pop-up with compare */
  profile(uid){const me=Auth.S.user;let p=null;
@@ -4299,7 +4301,7 @@ PAGES.leaderboard={t:'Leaderboard',html:()=>`${head('Community','Leaderboard','Y
   seg(lbTabs,b=>k=b.dataset.k);seg(lbWho,b=>who=b.dataset.w);
   lbPod.onclick=lbList.onclick=e=>{const b=e.target.closest('[data-u]');if(b)Game.profile(b.dataset.u);};
   cdCopy.onclick=async()=>copyText((await Friends.myLink()).link);
-  cdShare.onclick=async()=>{const l=(await Friends.myLink()).link;if(navigator.share)navigator.share({title:'My RM Revise card',url:l}).catch(()=>{});else copyText(l);};
+  cdShare.onclick=async()=>{const l=(await Friends.myLink()).link;if(navigator.share)navigator.share({title:'My Blueprint card',url:l}).catch(()=>{});else copyText(l);};
   cdAdd.onclick=()=>{const v=cdIn.value.trim();if(!v){toast('Paste the link first');return;}Links.open(v);cdIn.value='';};draw();}};
 
 /* ---------------- SHOP ---------------- */
@@ -4328,7 +4330,7 @@ PAGES.profile={t:'My Space',html:()=>`${head('Community','My Space','Your profil
    syMake.onclick=async()=>{cur=await Sync.make();en();qr(cur.link);copyText(cur.link);draw2();};
    const draw2=()=>{const st=document.querySelector('.stale');if(st)st.remove();};
    syCopy.onclick=()=>cur&&copyText(cur.link);syCode.onclick=()=>cur&&copyText('sync:'+cur.code);
-   syMail.onclick=()=>{if(!cur)return;location.href='mailto:?subject='+encodeURIComponent('My RM Revise sync link')+'&body='+encodeURIComponent('Open this on any device to load my RM Revise progress:\n\n'+cur.link);};
+   syMail.onclick=()=>{if(!cur)return;location.href='mailto:?subject='+encodeURIComponent('My Blueprint sync link')+'&body='+encodeURIComponent('Open this on any device to load my Blueprint progress:\n\n'+cur.link);};
    syLoad.onclick=()=>{const v=syIn.value.trim();if(!v){toast('Paste the link or code first');return;}Links.open(v);};
    psView.onclick=()=>Game.profile(u.uid);
    psNameGo.onclick=async()=>{try{Auth.apply(await Api.call('setName',{name:psName.value}));toast('Name updated');draw();}catch(e){toast(e.message);}};
@@ -4507,7 +4509,7 @@ PAGES.admin={t:'Admin',html:()=>`${head('Teachers','Admin','Write announcements,
   };
   const outHTML=L=>`<div class="card"><h3 style="margin-top:0">Your link</h3><div class="synctop"><div style="flex:1"><textarea readonly id="pbL" style="min-height:80px;font-family:ui-monospace,monospace;font-size:.72rem">${esc(L.link)}</textarea><div class="ctrl"><button class="btn sm" id="pbC">Copy link</button><button class="btn ghost sm" id="pbM">Copy a message for Google Classroom</button><button class="btn ghost sm" id="pbK">Copy as text code</button></div><p class="small muted">${L.link.length>2000?'This is a long link. If it gets cut off when you post it, students can paste the text code into My Space instead.':'Students open it once and the update loads.'}</p></div><div id="pbQR" class="qr"></div></div></div>`;
   const bindOut=()=>{if(!LAST||!G('pbC'))return;G('pbC').onclick=()=>copyText(LAST.link);G('pbK').onclick=()=>copyText('class:'+LAST.code);
-   G('pbM').onclick=()=>copyText(`New RM Revise update. Open this link on the device you revise on:\n${LAST.link}`);
+   G('pbM').onclick=()=>copyText(`New Blueprint update. Open this link on the device you revise on:\n${LAST.link}`);
    const q=G('pbQR');if(LAST.link.length<=2900&&typeof qrcode!=='undefined'){try{const r=qrcode(0,'L');r.addData(LAST.link);r.make();q.innerHTML=r.createSvgTag({cellSize:3,margin:2,scalable:true})+'<small>Show this on the board</small>';}catch(e){}}};
   const draw=()=>{T[tab]();state();};
   const setTab=t=>{tab=t;edit=null;document.querySelectorAll('#adTabs button').forEach(x=>x.classList.toggle('on',x.dataset.t===t));draw();};
@@ -4568,8 +4570,8 @@ function route(){if(/^#(sync|card|class)=/.test(location.hash||'')&&Auth.S.user)
  CUR=pg;const P=PAGES[pg];const main=document.getElementById('main');
  const idx=NAV.filter(n=>n.id).findIndex(n=>n.id===pg);const list=NAV.filter(n=>n.id&&!n.adm);const prev=list[idx-1],next=list[idx+1];
  main.innerHTML=P.html().replace(/(<p class="lead">[\s\S]*?<\/p>)/,m=>m+hackStrip(pg))+`<div class="flex" style="justify-content:space-between;margin-top:36px">${prev?`<a class="btn ghost" href="#${prev.id}">← ${prev.t}</a>`:'<span></span>'}${next?`<a class="btn" href="#${next.id}">${next.t} →</a>`:''}</div>
- <div class="foot"><div class="foot-by"><span class="cr-av">AL</span><span>Made by <b>Alexey Lykosov</b>, IGCSE Year 11 student</span></div>RM Revise is a student-made revision site for Cambridge IGCSE™ Design &amp; Technology 0445. It is not made or endorsed by Cambridge. Your progress stays in this browser: <a href="#privacy">privacy notice and delete my data</a>. Check the <a href="${LINKS.qual}" target="_blank" rel="noopener">official syllabus</a> for your exam year.</div>`;
- document.title=(pg==='home'?'':P.t+' · ')+'RM Revise – IGCSE D&T 0445';
+ <div class="foot">Blueprint is a student-made revision site for Cambridge IGCSE™ Design &amp; Technology 0445. It is not made or endorsed by Cambridge. Your progress stays in this browser: <a href="#privacy">privacy notice and delete my data</a>. Check the <a href="${LINKS.qual}" target="_blank" rel="noopener">official syllabus</a> for your exam year.</div>`;
+ document.title=(pg==='home'?'':P.t+' · ')+'Blueprint – IGCSE D&T 0445';
  document.querySelectorAll('nav.side a').forEach(a=>a.classList.toggle('on',a.dataset.id===pg));
  closeNav();window.scrollTo(0,0);
  if(P.init){try{P.init();}catch(e){console.error(e);}}

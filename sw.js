@@ -1,5 +1,5 @@
 /* RM Revise offline cache. The page itself is fetched fresh when online (so updates show straight away), and cached copies are used when offline. */
-const C='rm-revise-v1';
+const C='blueprint-v2';
 const CORE=['./','index.html','config.js','three.min.js','fonts/geist.woff2','fonts/geist-mono.woff2','manifest.json','icon-192.png','icon-512.png','favicon.svg'];
 self.addEventListener('install',e=>{e.waitUntil(caches.open(C).then(c=>Promise.all(CORE.map(u=>c.add(u).catch(()=>{})))).then(()=>self.skipWaiting()));});
 self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k!==C).map(k=>caches.delete(k)))).then(()=>self.clients.claim()));});

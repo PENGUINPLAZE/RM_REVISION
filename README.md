@@ -1,13 +1,11 @@
 <div align="center">
 
-# RM Revise
+# Blueprint
 
 **Revise Cambridge IGCSE Design & Technology 0445 one short lesson at a time.**
 Paper 1 Product Design · Paper 3 Resistant Materials
 
 **[Open the website →](https://penguinplaze.github.io/RM_REVISION/)**
-
-Made by **Alexey Lykosov**, IGCSE Year 11 student, Garden International School
 
 </div>
 
